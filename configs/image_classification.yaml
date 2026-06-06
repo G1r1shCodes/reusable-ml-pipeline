@@ -1,0 +1,49 @@
+# ============================================================
+# Image Classification — Example Config
+# ============================================================
+# Uses PyTorch ResNet on image folders.
+# Expected folder structure:
+#   data/images/train/class_a/img1.jpg ...
+#   data/images/val/class_b/img2.jpg ...
+#
+# Run: python run.py --config configs/image_classification.yaml
+
+project:
+  name: "image-classification-demo"
+  task: "classification"
+  data_type: "image"
+  seed: 42
+
+data:
+  train_path: "./data/images"
+  image_size: 224
+  split_ratio: 0.2
+  num_workers: 2
+
+preprocessing:
+  augmentation: true
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+model:
+  name: "ResNet18"
+  pretrained: true
+
+training:
+  epochs: 10
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: "adamw"
+  scheduler: "cosine"
+  early_stopping: true
+  patience: 3
+  gradient_clip: 1.0
+  device: "auto"
+
+evaluation:
+  metrics: ["accuracy", "f1", "precision", "recall", "confusion_matrix"]
+  generate_plots: true
+
+tracking:
+  enabled: true
+  experiment_name: "image-classification"

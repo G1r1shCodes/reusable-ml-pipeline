@@ -1,0 +1,34 @@
+# Core ML
+scikit-learn>=1.4.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Deep Learning
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.38.0
+
+# Optional boosting models
+xgboost>=2.0.0
+
+# Configuration & Validation
+pydantic>=2.6.0
+pyyaml>=6.0.1
+
+# Experiment Tracking
+mlflow>=2.10.0
+
+# Dashboard
+streamlit>=1.31.0
+plotly>=5.18.0
+
+# Image processing
+Pillow>=10.2.0
+
+# Utilities
+rich>=13.7.0
+click>=8.1.0
+tqdm>=4.66.0
+
+# Data validation
+pandera>=0.18.0

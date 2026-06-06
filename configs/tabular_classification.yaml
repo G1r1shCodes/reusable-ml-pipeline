@@ -1,0 +1,37 @@
+# ============================================================
+# Tabular Classification — Example Config
+# ============================================================
+# Uses sklearn models on CSV data.
+# Run: python run.py --config configs/tabular_classification.yaml
+
+project:
+  name: "tabular-classification-demo"
+  task: "classification"
+  data_type: "tabular"
+  seed: 42
+
+data:
+  train_path: "./data/sample_tabular.csv"
+  target_column: "target"
+  split_ratio: 0.2
+
+preprocessing:
+  scaler: "standard"
+  handle_missing: "median"
+
+model:
+  name: "RandomForest"
+  params:
+    n_estimators: 100
+    max_depth: 10
+
+training:
+  epochs: 1          # ignored for sklearn
+
+evaluation:
+  metrics: ["accuracy", "f1", "precision", "recall", "confusion_matrix"]
+  generate_plots: true
+
+tracking:
+  enabled: true
+  experiment_name: "tabular-classification"
