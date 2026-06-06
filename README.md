@@ -1,4 +1,4 @@
-# 🚀 Reusable ML Pipeline
+#  Reusable ML Pipeline
 
 A **no-code, configuration-driven machine learning pipeline** that lets anyone train AI models — even without ML experience. Just point to your data, pick a model, and click train!
 
@@ -10,7 +10,7 @@ A **no-code, configuration-driven machine learning pipeline** that lets anyone t
 
 ---
 
-## ✨ What Does This Do?
+##  What Does This Do?
 
 This tool helps you **train AI models** on your own data — no programming required!
 
@@ -22,12 +22,12 @@ This tool helps you **train AI models** on your own data — no programming requ
 | **Classify text** into categories | Is this review positive or negative? | ✅ |
 
 ### Two ways to use it:
-1. **🖥️ Dashboard** (recommended for beginners) — Visual interface with guided steps
-2. **⌨️ Command Line** — For power users who prefer YAML configs
+1. ** Dashboard** (recommended for beginners) — Visual interface with guided steps
+2. ** Command Line** — For power users who prefer YAML configs
 
 ---
 
-## 🚀 Quick Start (5 minutes)
+##  Quick Start (5 minutes)
 
 ### 1. Clone and Install
 
@@ -59,7 +59,7 @@ python run.py --config configs/tabular_classification.yaml
 
 ---
 
-## 🗺️ How It Works
+##  How It Works
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -82,13 +82,13 @@ Behind the scenes, the pipeline automatically:
 
 ---
 
-## 🤖 Available Models
+##  Available Models
 
-### 📊 For Spreadsheet Data (CSV files)
+###  For Spreadsheet Data (CSV files)
 
 | Model | Best For | Speed |
 |-------|----------|-------|
-| **Random Forest** ⭐ | General purpose — start here | Fast |
+| **Random Forest**  | General purpose — start here | Fast |
 | **Gradient Boosting** | High accuracy | Medium |
 | **XGBoost** | Competition-winning accuracy | Fast |
 | **Logistic Regression** | Simple problems, interpretability | Very Fast |
@@ -99,7 +99,7 @@ Behind the scenes, the pipeline automatically:
 
 | Model | Best For | Speed |
 |-------|----------|-------|
-| **ResNet-18** ⭐ | Most image tasks — start here | Fast |
+| **ResNet-18**  | Most image tasks — start here | Fast |
 | **ResNet-50** | Higher accuracy, larger datasets | Medium |
 | **EfficientNet-B0** | Best accuracy-to-speed ratio | Medium |
 | **Simple CNN** | Very small datasets, learning | Very Fast |
@@ -108,10 +108,9 @@ Behind the scenes, the pipeline automatically:
 
 | Model | Best For | Speed |
 |-------|----------|-------|
-| **DistilBERT** ⭐ | Most text tasks — start here | Fast |
+| **DistilBERT**  | Most text tasks — start here | Fast |
 | **BERT** | Maximum accuracy | Slow |
 
-⭐ = Recommended starting point
 
 ---
 
@@ -336,7 +335,7 @@ MIT License — free to use, modify, and distribute.
 
 ---
 
-## 🙏 Contributing
+##  Contributing
 
 1. Fork the repo
 2. Create a feature branch (`git checkout -b feature/my-feature`)
